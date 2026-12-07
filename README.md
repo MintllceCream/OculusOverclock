@@ -40,5 +40,29 @@
 ## Configuration
 
 You can customize temperature and battery thresholds at any time by editing:
-```text
+```
 /data/adb/modules/oculus_overclock/config.sh
+```
+Default values (temperatures are in tenths of a degree Celsius):
+POLL_INTERVAL=5     # Check interval in seconds
+TEMP_WARM=400       # 40.0°C -> Drop to Level 3
+TEMP_TOASTY=440     # 44.0°C -> Drop to Level 2
+TEMP_CRITICAL=480   # 48.0°C -> Emergency shutdown
+LOW_BATT_PCT=10     # <= 10% unplugged -> Drop to Level 3
+
+---
+
+## Troubleshooting & Logs
+To check if the daemon is running and view thermal/state events, run via ADB:
+```
+adb shell cat /data/local/tmp/oculus_oc.log
+```
+To verify active clock levels:
+```
+adb shell "getprop debug.oculus.cpuLevel && getprop debug.oculus.gpuLevel"
+```
+
+---
+
+## License
+Distributed under the GNU General Public License v3.0. See LICENSE for more information.
