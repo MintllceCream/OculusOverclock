@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="OculusOverclockLogo.png" alt="Oculus Overclock Logo" width="500">
+</div>
+
+
 # Oculus Overclock
 
 (Made for V50 Firmware) A Magisk module for the **Oculus Quest 1** (`monterey`) that locks the CPU and GPU to **Level 4** (maximum Snapdragon 835 performance) while actively monitoring battery temperature and charge levels to prevent overheating and sudden battery drop-offs.
